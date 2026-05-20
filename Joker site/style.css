@@ -1,0 +1,38 @@
+body{
+    background:#0d0d0d;
+    color:white;
+    font-family:Arial;
+}
+
+header{
+    padding:20px;
+    text-align:center;
+}
+
+.produtos{
+    display:flex;
+    justify-content:center;
+    margin-top:50px;
+}
+
+.card{
+    background:#161616;
+    padding:20px;
+    border-radius:15px;
+    width:250px;
+    text-align:center;
+}
+
+button{
+    background:#00ff88;
+    border:none;
+    padding:10px 20px;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+.card:hover{
+    transform:scale(1.05);
+    transition:0.3s;
+    box-shadow:0 0 20px #00ff88;
+}
